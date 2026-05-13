@@ -1,0 +1,11 @@
+{
+  "name": "symptom-checker",
+  "version": "1.0.0",
+  "description": "AI-Powered Symptom Checker - Root",
+  "scripts": {
+    "install-all": "cd server && npm install && cd ../client && npm install",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "dev": "cd server && node server.js"
+  }
+}
